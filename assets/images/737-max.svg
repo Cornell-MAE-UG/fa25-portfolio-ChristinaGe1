@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#1f3a5f"/>
+  <g fill="#e8eef5" transform="translate(400 230) rotate(-12)">
+    <ellipse cx="0" cy="0" rx="260" ry="26"/>
+    <path d="M-40 -10 L-150 -150 L-110 -150 L60 -10 Z"/>
+    <path d="M-40 10 L-150 150 L-110 150 L60 10 Z"/>
+    <path d="M-215 -8 L-265 -80 L-240 -80 L-185 -8 Z"/>
+    <path d="M-215 8 L-265 70 L-240 70 L-185 8 Z"/>
+  </g>
+  <text x="400" y="440" font-family="Helvetica, Arial, sans-serif" font-size="40" font-weight="bold" fill="#e8eef5" text-anchor="middle">737 MAX Case Study</text>
+  <text x="400" y="475" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#a9bcd0" text-anchor="middle">MAE 4300 · Engineering Ethics</text>
+</svg>
