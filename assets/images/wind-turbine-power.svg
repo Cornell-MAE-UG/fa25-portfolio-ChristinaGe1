@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" role="img" aria-labelledby="chart-title chart-desc">
+  <title id="chart-title">Simulated peak versus highest measured shaft power by wind speed</title>
+  <desc id="chart-desc">Line chart of shaft power in watts against wind speed in meters per second. Simulated peak: 0.641 W at 4 m/s, 1.252 W at 5 m/s, 2.165 W at 6 m/s, 5.134 W at 8 m/s. Highest measured: 0.074 W at 4 m/s, 0.195 W at 5 m/s, 0.487 W at 6 m/s, 2.046 W at 8 m/s. The measured values at 4 and 5 m/s are lower bounds because those sweeps did not bracket a peak.</desc>
+  <rect width="640" height="420" fill="#ffffff"/>
+
+  <g font-family="Helvetica, Arial, sans-serif" fill="#555555">
+    <!-- Gridlines and y-axis ticks (0 to 6 W) -->
+    <g stroke="#e6e6e6" stroke-width="1">
+      <line x1="80" y1="290" x2="600" y2="290"/>
+      <line x1="80" y1="240" x2="600" y2="240"/>
+      <line x1="80" y1="190" x2="600" y2="190"/>
+      <line x1="80" y1="140" x2="600" y2="140"/>
+      <line x1="80" y1="90" x2="600" y2="90"/>
+      <line x1="80" y1="40" x2="600" y2="40"/>
+    </g>
+    <line x1="80" y1="340" x2="600" y2="340" stroke="#999999" stroke-width="1"/>
+    <g font-size="18" text-anchor="end">
+      <text x="70" y="346">0</text>
+      <text x="70" y="296">1</text>
+      <text x="70" y="246">2</text>
+      <text x="70" y="196">3</text>
+      <text x="70" y="146">4</text>
+      <text x="70" y="96">5</text>
+      <text x="70" y="46">6</text>
+    </g>
+    <!-- X-axis ticks (4 to 8 m/s) -->
+    <g font-size="18" text-anchor="middle">
+      <text x="132" y="366">4</text>
+      <text x="236" y="366">5</text>
+      <text x="340" y="366">6</text>
+      <text x="444" y="366">7</text>
+      <text x="548" y="366">8</text>
+    </g>
+    <!-- Axis titles -->
+    <text x="340" y="402" font-size="20" fill="#333333" text-anchor="middle">Wind speed (m/s)</text>
+    <text x="22" y="190" font-size="20" fill="#333333" text-anchor="middle" transform="rotate(-90 22 190)">Shaft power (W)</text>
+  </g>
+
+  <!-- Simulated peak: solid blue line, circle markers -->
+  <polyline points="132,307.95 236,277.4 340,231.75 548,83.3" fill="none" stroke="#257de0" stroke-width="2.5" stroke-linejoin="round"/>
+  <g fill="#257de0" stroke="#ffffff" stroke-width="2">
+    <circle cx="132" cy="307.95" r="6"/>
+    <circle cx="236" cy="277.4" r="6"/>
+    <circle cx="340" cy="231.75" r="6"/>
+    <circle cx="548" cy="83.3" r="6"/>
+  </g>
+
+  <!-- Highest measured: dashed orange line, square markers -->
+  <polyline points="132,336.3 236,330.25 340,315.65 548,237.7" fill="none" stroke="#f47230" stroke-width="2.5" stroke-dasharray="8 5" stroke-linejoin="round"/>
+  <g fill="#f47230" stroke="#ffffff" stroke-width="2">
+    <rect x="126" y="330.3" width="12" height="12"/>
+    <rect x="230" y="324.25" width="12" height="12"/>
+    <rect x="334" y="309.65" width="12" height="12"/>
+    <rect x="542" y="231.7" width="12" height="12"/>
+  </g>
+
+  <!-- Selective value labels at 8 m/s -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333333" text-anchor="end">
+    <text x="534" y="76">5.13 W</text>
+    <text x="534" y="230">2.05 W</text>
+  </g>
+
+  <!-- Legend -->
+  <g font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#333333">
+    <line x1="100" y1="62" x2="136" y2="62" stroke="#257de0" stroke-width="2.5"/>
+    <circle cx="118" cy="62" r="6" fill="#257de0" stroke="#ffffff" stroke-width="2"/>
+    <text x="146" y="68">Simulated peak</text>
+    <line x1="100" y1="94" x2="136" y2="94" stroke="#f47230" stroke-width="2.5" stroke-dasharray="8 5"/>
+    <rect x="112" y="88" width="12" height="12" fill="#f47230" stroke="#ffffff" stroke-width="2"/>
+    <text x="146" y="100">Highest measured</text>
+  </g>
+</svg>
